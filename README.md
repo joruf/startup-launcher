@@ -9,7 +9,7 @@ position memory.
 
 ## Screenshots
 
-**Main window** — grouped entries, per-row Launch/Enabled, sortable columns,
+**Main window** - grouped entries, per-row Launch/Enabled, sortable columns,
 click-to-edit fields, and remembered window positions:
 
 ![Main window](docs/screenshots/main-window.png)
